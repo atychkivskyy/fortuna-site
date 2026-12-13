@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fortuna - Own Wealth</title>
+<meta name="description" content="The money in your pocket, at home and left over from your travels, in one clear total on your iPhone.">
+<meta property="og:title" content="Fortuna - Own Wealth">
+<meta property="og:description" content="The money in your pocket, at home and left over from your travels, in one clear total on your iPhone.">
+<meta property="og:image" content="https://thefortuna.app/icon.png">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="preload" href="/fonts/SchibstedGrotesk.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script src="/coins.js" defer></script>
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="/"><img src="/icon.png" alt="" width="36" height="36">Fortuna</a>
+  <nav aria-label="Main"><a href="/privacy">Privacy</a><a href="/support">Support</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <h1>Know what you have</h1>
+    <p class="lead">The money in your pocket, at home and left over from your travels. One clear total, kept private on your iPhone.</p>
+    <p class="soon">Coming soon to the App Store</p>
+  </div>
+  <img class="phone" src="/img/home.png" width="721" height="1568" alt="Fortuna's Home screen: a total balance in euros above wallets in euros, pounds and dollars.">
+  <svg class="metals" width="0" height="0" aria-hidden="true">
+    <linearGradient id="silver" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#c3c4ca"/></linearGradient>
+    <linearGradient id="steel" x2="1" y2="1"><stop stop-color="#dcdde1"/><stop offset="1" stop-color="#8f9198"/></linearGradient>
+    <linearGradient id="graphite" x2="1" y2="1"><stop stop-color="#5b5c63"/><stop offset="1" stop-color="#2b2c30"/></linearGradient>
+  </svg>
+  <button class="coin" type="button" aria-label="Pick up the 2 euro coin" data-currency="€" data-cents="200" style="--mm:25.75;--x:5%;--y:67%;--mx:5%;--my:3.9rem;--turn:-14deg;--i:0"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="54" r="49" fill="#8d8f96"/><circle cx="50" cy="50" r="49" fill="url(#silver)"/><circle cx="50" cy="50" r="34" fill="url(#steel)" stroke="#8d8f96" stroke-width="1.5"/><text x="50" y="67" style="font-size:46px">2</text></svg></button>
+  <button class="coin" type="button" aria-label="Pick up the 1 pound coin" data-currency="£" data-cents="100" style="--mm:23.43;--x:18%;--y:74%;--mx:29%;--my:5.5rem;--turn:11deg;--i:1"><svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,4.0 75.0,10.7 93.3,29.0 100.0,54.0 93.3,79.0 75.0,97.3 50.0,104.0 25.0,97.3 6.7,79.0 0.0,54.0 6.7,29.0 25.0,10.7" fill="#5d5f66"/><polygon points="50.0,0.0 75.0,6.7 93.3,25.0 100.0,50.0 93.3,75.0 75.0,93.3 50.0,100.0 25.0,93.3 6.7,75.0 0.0,50.0 6.7,25.0 25.0,6.7" fill="url(#steel)"/><circle cx="50" cy="50" r="34" fill="url(#silver)" stroke="#5d5f66" stroke-width="1.5"/><text x="50" y="62" style="font-size:32px">£1</text></svg></button>
+  <button class="coin" type="button" aria-label="Pick up the 50 cent coin" data-currency="€" data-cents="50" style="--mm:24.25;--x:30%;--y:63%;--mx:52%;--my:3.9rem;--turn:-6deg;--i:2"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="54" r="49" fill="#5d5f66"/><circle cx="50" cy="50" r="49" fill="url(#steel)"/><circle cx="50" cy="50" r="43" fill="none" stroke="#5d5f66" stroke-width="1.5"/><text x="50" y="67" style="font-size:46px">50</text></svg></button>
+  <button class="coin" type="button" aria-label="Pick up the 25 cent US coin" data-currency="$" data-cents="25" style="--mm:24.26;--x:42%;--y:76%;--mx:75%;--my:5rem;--turn:16deg;--i:3"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="54" r="49" fill="#8d8f96"/><circle cx="50" cy="50" r="49" fill="url(#silver)"/><circle cx="50" cy="50" r="46" fill="none" stroke="#8d8f96" stroke-width="5" stroke-dasharray="1.2 2.4"/><text x="50" y="63" style="font-size:36px">25¢</text></svg></button>
+  <button class="coin" type="button" aria-label="Pick up the 1 euro coin" data-currency="€" data-cents="100" style="--mm:23.25;--x:51.5%;--y:60%;--mx:7%;--my:9.4rem;--turn:9deg;--i:4"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="54" r="49" fill="#5d5f66"/><circle cx="50" cy="50" r="49" fill="url(#steel)"/><circle cx="50" cy="50" r="34" fill="url(#silver)" stroke="#5d5f66" stroke-width="1.5"/><text x="50" y="67" style="font-size:46px">1</text></svg></button>
+  <button class="coin" type="button" aria-label="Pick up the 5 cent coin" data-currency="€" data-cents="5" style="--mm:21.25;--x:19%;--y:55%;--mx:30%;--my:10.4rem;--turn:-20deg;--i:5"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="54" r="49" fill="#1c1d20"/><circle cx="50" cy="50" r="49" fill="url(#graphite)"/><circle cx="50" cy="50" r="43" fill="none" stroke="#1c1d20" stroke-width="1.5"/><text fill="#fff" x="50" y="68" style="font-size:50px">5</text></svg></button>
+  <button class="coin" type="button" aria-label="Pick up the 2 pound coin" data-currency="£" data-cents="200" style="--mm:28.4;--x:89%;--y:55%;--mx:50%;--my:9.3rem;--turn:-10deg;--i:6"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="54" r="49" fill="#5d5f66"/><circle cx="50" cy="50" r="49" fill="url(#steel)"/><circle cx="50" cy="50" r="34" fill="url(#silver)" stroke="#5d5f66" stroke-width="1.5"/><text x="50" y="62" style="font-size:34px">£2</text></svg></button>
+  <button class="coin" type="button" aria-label="Pick up the 20 cent coin" data-currency="€" data-cents="20" style="--mm:22.25;--x:90%;--y:79%;--mx:75%;--my:10.2rem;--turn:18deg;--i:7"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="54" r="49" fill="#5d5f66"/><circle cx="50" cy="50" r="49" fill="url(#steel)"/><circle cx="50" cy="50" r="43" fill="none" stroke="#5d5f66" stroke-width="1.5"/><text x="50" y="67" style="font-size:46px">20</text></svg></button>
+  <div class="tally" hidden><span>Pick up the coins to count them.</span><output></output><button type="button" hidden>Put them back</button></div>
+</section>
+
+<section class="part activity">
+  <img class="phone" src="/img/activity.png" width="721" height="1568" loading="lazy" alt="Fortuna's Activity screen: income and expenses grouped by day, with each day's net.">
+  <div>
+    <h2>See where it went</h2>
+    <p>Record what you spend, receive and move between wallets. Fortuna keeps it in order, day by day, with a total for each.</p>
+    <p>Need an old one? Search by name or wallet.</p>
+  </div>
+</section>
+
+<section class="part sends">
+  <h2>The only thing Fortuna sends</h2>
+  <p class="pair">USD<br>EUR</p>
+  <p>Two currency codes, to get the exchange rate. Your amounts, names and wallets stay on your iPhone. No account, no ads, no tracking.</p>
+</section>
+
+<section class="part beginning">
+  <h2>It is just<br>the beginning</h2>
+  <p>There is more to come.</p>
+</section>
+
+<!-- At launch: link "Coming soon" (here and in the hero) to the App Store page. -->
+<section class="part get">
+  <h2>Coming soon to the App Store</h2>
+  <p>Free to download for iPhone with iOS 27.</p>
+</section>
+</main>
+<footer class="foot">
+  <a href="/privacy">Privacy Policy</a>
+  <a href="/support">Support</a>
+  <a href="mailto:hello@thefortuna.app">hello@thefortuna.app</a>
+</footer>
+</body>
+</html>
